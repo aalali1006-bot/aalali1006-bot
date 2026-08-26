@@ -46,7 +46,7 @@ A public portfolio project demonstrating Terraform-based Azure infrastructure, l
 
 
 
-**[Claude Certified Architect – Foundations](https://verify.skilljar.com/c/cdvmyi9gwwm6)** — Anthropic. Focus: AI architecture.
+**[Claude Certified Architect – Foundations]((https://credverify-affgullv.manus.space/?code=4BHAJ9sii9kEpp6bjeUMBy))** — Anthropic. Focus: AI architecture.
 
 
 

@@ -26,11 +26,15 @@ A public portfolio project demonstrating Terraform-based Azure infrastructure, l
 
 
 
-| Cloud Security | Detection & Response | Engineering |
+**Cloud Security:** Azure, Terraform, RBAC, Key Vault and Log Analytics.
 
-|---|---|---|
 
-| Azure, Terraform, RBAC, Key Vault, Log Analytics | KQL, audit logging, sign-in triage, incident response | Python, GitHub Actions, secure automation |
+
+**Detection & Response:** KQL, audit logging, sign-in triage and incident response.
+
+
+
+**Engineering:** Python, GitHub Actions and secure automation.
 
 
 
@@ -38,19 +42,23 @@ A public portfolio project demonstrating Terraform-based Azure infrastructure, l
 
 
 
-| Credential | Issuer | Focus |
+**AI Agents for Cybersecurity** — LinkedIn Learning. Focus: AI Agents, Cybersecurity and Artificial Intelligence.
 
-|---|---|---|
 
-| AI Agents for Cybersecurity | LinkedIn Learning | AI Agents, Cybersecurity, AI |
 
-| [Claude Certified Architect – Foundations](https://verify.skilljar.com/c/cdvmyi9gwwm6) | Anthropic | AI architecture |
+**[Claude Certified Architect – Foundations](https://verify.skilljar.com/c/cdvmyi9gwwm6)** — Anthropic. Focus: AI architecture.
 
-| Career Essentials in Generative AI | Microsoft & LinkedIn Learning | Generative AI, Copilot, Responsible AI |
 
-| Artificial Intelligence Foundations: Neural Networks | LinkedIn Learning | Machine Learning and AI |
 
-| Career Essentials in Data Analysis | Microsoft & LinkedIn Learning | Data analysis and visualization |
+**Career Essentials in Generative AI** — Microsoft & LinkedIn Learning. Focus: Generative AI, Copilot and Responsible AI.
+
+
+
+**Artificial Intelligence Foundations: Neural Networks** — LinkedIn Learning. Focus: Machine Learning and AI.
+
+
+
+**Career Essentials in Data Analysis** — Microsoft & LinkedIn Learning. Focus: Data analysis and visualization.
 
 
 

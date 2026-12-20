@@ -56,7 +56,8 @@ Log Analytics and KQL detections, hash-linked audit chains, incident-response ru
 | :--- | :--- | :--- |
 | **[Secure Azure Workload Lab](https://github.com/aalali1006-bot/azure-cloud-security-portfolio)** | Hardened Azure environment as code: least-privilege RBAC with negative tests, Key Vault hardening, KQL detection for sign-in anomalies and an IR runbook. | `Terraform` `Azure` `KQL` `Python` `GitHub Actions` |
 | **[TaxSecure Portal](https://github.com/aalali1006-bot/taxsecure-portal)** | Secure client-document portal for tax firms: role-based workflows, upload allowlist, hash-linked audit chain, data-minimised Teams handoff and Zscaler ZPA zero trust. | `TypeScript` `Node.js` `Drizzle` `Terraform` `Zscaler` |
-| **[3D Application Site](https://ali-bewerbung.manus.space)** · [source](https://github.com/aalali1006-bot/Ali-bwerbung) | Immersive application experience with scroll-driven 3D effects and a "skill shop" concept with certificates, references and CV download. | `React` `GSAP` `Three.js` `Lenis` |
+| **[Terraform secure storage module](https://github.com/aalali1006-bot/terraform-azurerm-secure-storage-account)** | Azure Storage Account module that is secure by default – you opt in to the unsafe options, not out of them. Mocked `terraform test` in CI, no Azure account needed. | `Terraform` `AzureRM` `GitHub Actions` |
+| **[Application Site](https://ali-bewerbung.manus.space)** · [source](https://github.com/aalali1006-bot/Ali-bwerbung) | Immersive, scroll-driven application page with GSAP panel choreography, cursor glow and a "skill shop" concept with certificates, references and CV download. | `React` `TypeScript` `GSAP` `Vite` |
 | **[Franz Entrümpelung](https://franz-entrumpelung.at)** | Live client website for a clearance company in Vienna: service pages, AI FAQ chat with vetted answers, pricing and an SEO/GEO system. | `React` `Vite` `TypeScript` `SEO/GEO` |
 
 ---
